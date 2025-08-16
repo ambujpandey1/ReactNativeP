@@ -12,6 +12,8 @@
   "dependencies": {
     "expo": "~52.0.27",
     "expo-status-bar": "~2.0.1",
+    "json-server": "^1.0.0-beta.3",
+    "learn-react-native-all": "file:",
     "react": "18.3.1",
     "react-native": "0.76.6"
   },
